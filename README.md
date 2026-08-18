@@ -21,7 +21,7 @@ A machine learning web application that classifies SMS messages as **Spam** or *
 - NumPy
 - TF-IDF
 - Multinomial Naive Bayes
-
+##Project-demo:https://sms-spam-classifier-jfda.onrender.com
 ## 📂 Project Structure
 
 ```text
@@ -33,3 +33,4 @@ Sms-spam-classification/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
